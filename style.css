@@ -1,0 +1,64 @@
+:root {
+  --color-page: hsl(212, 45%, 89%);
+  --color-card: hsl(0, 0%, 100%);
+  --color-heading: hsl(218, 44%, 22%);
+  --color-body: hsl(216, 15%, 48%);
+  --radius-card: 1.25rem;
+  --radius-qr: 0.625rem;
+  --shadow-card: 0 1.5625rem 1.5625rem hsl(0, 0%, 0%, 0.05);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Outfit", system-ui, -apple-system, "Segoe UI", sans-serif;
+  background-color: var(--color-page);
+  color: var(--color-body);
+}
+
+.page {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem 1rem;
+}
+
+.card {
+  width: min(100%, 20rem);
+  padding: 1rem 1rem 2.5rem;
+  background-color: var(--color-card);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  text-align: center;
+}
+
+.card__qr {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: var(--radius-qr);
+}
+
+.card__title {
+  margin: 1.5rem 0 0;
+  padding-inline: 0.5rem;
+  font-size: 1.375rem;
+  line-height: 1.27;
+  font-weight: 700;
+  color: var(--color-heading);
+  text-wrap: balance;
+}
+
+.card__text {
+  margin: 1rem 0 0;
+  padding-inline: 1rem;
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  letter-spacing: 0.0125rem;
+}
